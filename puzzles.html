@@ -1,0 +1,82 @@
+<!--
+  Author: Michael Mimnaugh
+  Filename: puzzles.html
+  Description: Interactive click-to-play chess puzzles page powered by JavaScript
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Master the 64 Squares | Tactical Puzzles</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <h1>Interactive Chess Puzzles</h1>
+    <p>Sharpen Your Tactical Vision with Forks, Pins, and Checkmates</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="openings.html">Openings</a>
+    <a href="endgames.html">Endgames</a>
+    <a href="puzzles.html" class="active">Puzzles</a>
+    <a href="contact.html">Contact &amp; Resources</a>
+  </nav>
+
+  <main>
+    <section class="card">
+      <h2>How to Play These Puzzles</h2>
+      <p>
+        Tactical puzzles train you to spot forcing moves—checks, captures, and double attacks—that win material or deliver checkmate. <strong>Click a White piece</strong> on the board below to select it, then <strong>click the destination square</strong> to play your move!
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Puzzle 1: The Royal Fork (White to Move)</h2>
+      <p>
+        <strong>Goal:</strong> Move White's Knight on <strong>e5</strong> to attack Black's King on <strong>e8</strong> and Queen on <strong>d8</strong> at the exact same time.
+      </p>
+
+      <div id="board1" class="chess-board" aria-label="Interactive chessboard for Puzzle 1"></div>
+
+      <div class="puzzle-controls">
+        <button type="button" onclick="resetPuzzle(1)">Reset Board</button>
+        <button type="button" onclick="toggleHint(1)">Show / Hide Hint</button>
+      </div>
+
+      <p id="hint1" style="display: none; margin-top: 0.75rem; text-align: center;">
+        <strong>Hint:</strong> Click the White Knight on <strong>e5</strong> and jump it to <strong>f7</strong>.
+      </p>
+      <p id="feedback1" style="font-weight: 700; margin-top: 0.75rem; text-align: center;"></p>
+    </section>
+
+    <section class="card">
+      <h2>Puzzle 2: Back-Rank Checkmate (White to Move)</h2>
+      <p>
+        <strong>Goal:</strong> Black's King on <strong>g8</strong> is trapped behind its own pawns. Deliver checkmate in one move with White's Rook!
+      </p>
+
+      <div id="board2" class="chess-board" aria-label="Interactive chessboard for Puzzle 2"></div>
+
+      <div class="puzzle-controls">
+        <button type="button" onclick="resetPuzzle(2)">Reset Board</button>
+        <button type="button" onclick="toggleHint(2)">Show / Hide Hint</button>
+      </div>
+
+      <p id="hint2" style="display: none; margin-top: 0.75rem; text-align: center;">
+        <strong>Hint:</strong> Click the White Rook on <strong>d1</strong> and slide it all the way up the open d-file to <strong>d8</strong>.
+      </p>
+      <p id="feedback2" style="font-weight: 700; margin-top: 0.75rem; text-align: center;"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Michael Mimnaugh | Website Page Development Final Project</p>
+  </footer>
+
+</body>
+</html>

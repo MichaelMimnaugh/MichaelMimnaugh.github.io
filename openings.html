@@ -1,0 +1,140 @@
+<!--
+  Author: Michael Mimnaugh
+  Filename: openings.html
+  Description: Essential chess openings page featuring a comparison table and interactive video demonstrations
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Master the 64 Squares | Chess Openings</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <h1>Essential Chess Openings</h1>
+    <p>Build a Strong Foundation in the First Few Moves</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="openings.html" class="active">Openings</a>
+    <a href="endgames.html">Endgames</a>
+    <a href="puzzles.html">Puzzles</a>
+    <a href="contact.html">Contact &amp; Resources</a>
+  </nav>
+
+  <main>
+    <section class="card">
+      <h2>Why Openings Matter</h2>
+      <p>
+        The opening phase sets the tone for the entire game. Instead of memorizing dozens of moves early on, focus on controlling the central squares (e4, d4, e5, and d5), developing your Knights and Bishops quickly, and castling your King to safety.
+      </p>
+    </section>
+
+        <section class="card">
+      <h2>Make Sure to Castle</h2>
+      <div class="image-gallery">
+        <figure>
+          <img src="castling.gif" alt="Animated demonstration of a King and Rook castling to safety">
+          <figcaption>
+            When there are no pieces separating your King from one of it's rooks you are allowed to castle. You should try to castle your King as quickly as possible as it greatly improves your King's safety and centralizes your rook.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+
+    <section class="card">
+      <h2>Popular Chess Openings Comparison</h2>
+      <p>
+        Use the algebraic notation covered on the home page to read the starting moves for five classic chess openings below, or click <strong>Show Opening</strong> to watch the moves played out on the board:
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Opening Name</th>
+            <th>Starting Moves</th>
+            <th>Color</th>
+            <th>Play Style</th>
+            <th>Best For</th>
+            <th>Demonstration</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Italian Game</td>
+            <td>1. e4 e5 2. Nf3 Nc6 3. Bc4</td>
+            <td>White</td>
+            <td>Classical &amp; Tactical</td>
+            <td>Beginners learning rapid development and center control</td>
+            <td>
+              <button type="button" onclick="showOpeningVideo('Italian Game', '1. e4 e5 2. Nf3 Nc6 3. Bc4', 'italian-game')">Show Opening</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Ruy Lopez (Spanish Game)</td>
+            <td>1. e4 e5 2. Nf3 Nc6 3. Bb5</td>
+            <td>White</td>
+            <td>Strategic &amp; Positional</td>
+            <td>Players who enjoy long-term pressure on the center</td>
+            <td>
+              <button type="button" onclick="showOpeningVideo('Ruy Lopez (Spanish Game)', '1. e4 e5 2. Nf3 Nc6 3. Bb5', 'ruy-lopez')">Show Opening</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Queen's Gambit</td>
+            <td>1. d4 d5 2. c4</td>
+            <td>White</td>
+            <td>Solid &amp; Positional</td>
+            <td>Players seeking strong central space and structured plans</td>
+            <td>
+              <button type="button" onclick="showOpeningVideo('Queen\'s Gambit', '1. d4 d5 2. c4', 'queens-gambit')">Show Opening</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Sicilian Defense</td>
+            <td>1. e4 c5</td>
+            <td>Black</td>
+            <td>Sharp &amp; Counterattacking</td>
+            <td>Aggressive players fighting for a win with the Black pieces</td>
+            <td>
+              <button type="button" onclick="showOpeningVideo('Sicilian Defense', '1. e4 c5', 'sicilian-defense')">Show Opening</button>
+            </td>
+          </tr>
+          <tr>
+            <td>French Defense</td>
+            <td>1. e4 e6 2. d4 d5</td>
+            <td>Black</td>
+            <td>Resilient &amp; Counterattacking</td>
+            <td>Players who like solid pawn chains and queenside counterplay</td>
+            <td>
+              <button type="button" onclick="showOpeningVideo('French Defense', '1. e4 e6 2. d4 d5', 'french-defense')">Show Opening</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="opening-viewer" class="card" style="display: none;">
+      <h2 id="opening-video-title">Opening Demonstration</h2>
+      <p id="opening-video-moves"></p>
+      <div class="video-wrapper">
+        <video id="opening-video-player" controls>
+          <source id="opening-source-webm" src="" type="video/webm">
+          <source id="opening-source-mp4" src="" type="video/mp4">
+          Your browser does not support the HTML5 video tag.
+        </video>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Michael Mimnaugh | Website Page Development Final Project</p>
+  </footer>
+
+</body>
+</html>

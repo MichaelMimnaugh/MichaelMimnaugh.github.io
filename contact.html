@@ -1,0 +1,102 @@
+<!--
+  Author: Michael Mimnaugh
+  Filename: contact.html
+  Description: Contact form and external chess learning resources page
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Master the 64 Squares | Contact &amp; Resources</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Contact &amp; Chess Resources</h1>
+    <p>Request Lesson Topics, Submit Puzzles, or Explore Free Study Tools</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="openings.html">Openings</a>
+    <a href="endgames.html">Endgames</a>
+    <a href="puzzles.html">Puzzles</a>
+    <a href="contact.html" class="active">Contact &amp; Resources</a>
+  </nav>
+
+  <main>
+    <section class="card">
+      <h2>Send a Chess Question or Topic Request</h2>
+      <p>
+        Have a question about an opening line or want to suggest a puzzle for the site? Fill out the form below.
+      </p>
+
+      <form action="#" method="post" onsubmit="alert('Thank you for your message! Your chess feedback has been recorded.'); return false;">
+        <!-- 1. Text Box -->
+        <div class="form-group">
+          <label for="visitor-name">Your Name:</label>
+          <input type="text" id="visitor-name" name="visitor-name" placeholder="Enter your name" required>
+        </div>
+
+        <!-- 2. Two Radio Buttons -->
+        <div class="form-group inline-options">
+          <label>Current Chess Experience Level:</label>
+          <label><input type="radio" name="skill-level" value="beginner" checked> Beginner (0–1000 rating)</label>
+          <label><input type="radio" name="skill-level" value="intermediate"> Intermediate (1000+ rating)</label>
+        </div>
+
+        <!-- 3. Two Checkboxes -->
+        <div class="form-group inline-options">
+          <label>Which Topics Would You Like to See More Of?</label>
+          <label><input type="checkbox" name="topics" value="openings"> Opening Traps &amp; Plans</label>
+          <label><input type="checkbox" name="topics" value="endgames"> Endgame Checkmate Drills</label>
+        </div>
+
+        <!-- 4. Dropdown Box -->
+        <div class="form-group">
+          <label for="time-control">Favorite Chess Time Control:</label>
+          <select id="time-control" name="time-control">
+            <option value="bullet">Bullet (1–2 minutes)</option>
+            <option value="blitz">Blitz (3–5 minutes)</option>
+            <option value="rapid" selected>Rapid (10–15 minutes)</option>
+            <option value="classical">Classical (30+ minutes)</option>
+          </select>
+        </div>
+
+        <!-- Optional Message Area -->
+        <div class="form-group">
+          <label for="comments">Questions or Puzzle Suggestions:</label>
+          <textarea id="comments" name="comments" rows="4" placeholder="Write your question or paste a chess position..."></textarea>
+        </div>
+
+        <button type="submit">Submit Feedback</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Recommended External Chess Resources</h2>
+      <p>
+        Continue practicing your openings, endgames, and tactics using these free online platforms, or reach out directly via email:
+      </p>
+      <ul>
+        <li>
+          <a href="https://lichess.org" target="_blank" rel="noopener noreferrer">Lichess.org</a> — Free, open-source platform for playing games, using the analysis board, and solving unlimited tactical puzzles.
+        </li>
+        <li>
+          <a href="https://chess.com" target="_blank" rel="noopener noreferrer">Chess.com Lessons</a> — Interactive beginner-to-advanced lessons and opening explorers.
+        </li>
+        <li>
+          <a href="mailto:michael.mimnaugh@example.com">Email Michael Mimnaugh</a> — Send direct questions, game links, or feedback about this project.
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Michael Mimnaugh | Website Page Development Final Project</p>
+  </footer>
+
+</body>
+</html>

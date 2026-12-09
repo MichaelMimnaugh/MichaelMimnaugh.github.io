@@ -1,0 +1,344 @@
+/* 
+  Author: Michael Mimnaugh
+  Filename: styles.css
+  Description: External stylesheet for the Chess Learning Hub final project
+*/
+
+/* Import Google Fonts (Week 14 Technique) */
+@import url('https://googleapis.com');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  color: #1f2933;
+  line-height: 1.6;
+  /* Pure CSS repeating chessboard background pattern (Week 14 Gradients) */
+  background-color: #e2e8f0;
+  background-image:
+    linear-gradient(45deg, #cbd5e1 25%, transparent 25%),
+    linear-gradient(-45deg, #cbd5e1 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #cbd5e1 75%),
+    linear-gradient(-45deg, transparent 75%, #cbd5e1 75%);
+  background-size: 80px 80px;
+  background-position: 0 0, 0 40px, 40px -40px, -40px 0;
+  background-attachment: fixed;
+}
+
+
+/* Header with Hexadecimal Linear Gradient (Week 14 Technique) */
+header {
+  background: linear-gradient(135deg, #1b263b, #415a77);
+  color: #ffffff;
+  text-align: center;
+  padding: 2.5rem 1rem;
+}
+
+h1 {
+  font-family: 'Merriweather', serif;
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  font-family: 'Merriweather', serif;
+  color: #1b263b;
+  margin-bottom: 0.75rem;
+  border-bottom: 2px solid #d9e2ec;
+  padding-bottom: 0.35rem;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+/* Flexbox Navigation Bar */
+nav {
+  background-color: #0d1b2a;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.75rem;
+}
+
+nav a {
+  color: #e0e1dd;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+  background-color: #415a77;
+  color: #ffffff;
+}
+
+main {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Keyframe Animation with animation-fill-mode (Week 14 Technique) */
+@keyframes slideFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 1.75rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  animation-name: slideFadeIn;
+  animation-duration: 0.7s;
+  animation-fill-mode: forwards;
+}
+
+/* Images & CSS Filter on Hover (Week 14 Technique) */
+.image-gallery {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+}
+
+.image-gallery figure {
+  text-align: center;
+  max-width: 400px;
+}
+
+.image-gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  border: 2px solid #1b263b;
+  filter: contrast(105%);
+  transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.image-gallery img:hover {
+  filter: brightness(110%) contrast(115%);
+  transform: scale(1.02);
+}
+
+/* Table Styles (for openings.html) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th,
+td {
+  border: 1px solid #cbd5e1;
+  padding: 0.75rem;
+  text-align: left;
+}
+
+th {
+  background-color: #1b263b;
+  color: #ffffff;
+}
+
+tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+/* Ordered List Styles (for endgames.html) */
+ol {
+  margin-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+ol li {
+  margin-bottom: 0.6rem;
+}
+
+/* Video Container */
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 6px;
+  margin-top: 1rem;
+}
+
+.video-wrapper iframe,
+.video-wrapper video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Form & Button Styles (for puzzles.html and contact.html) */
+.form-group {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.35rem;
+}
+
+input[type="text"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+.inline-options label {
+  display: inline-block;
+  margin-right: 1rem;
+  font-weight: 400;
+}
+
+button {
+  background-color: #1b263b;
+  color: #ffffff;
+  border: none;
+  padding: 0.65rem 1.25rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+button:hover {
+  background-color: #415a77;
+}
+
+footer {
+  background-color: #0d1b2a;
+  color: #e0e1dd;
+  text-align: center;
+  padding: 1.25rem;
+  margin-top: 2rem;
+}
+
+/* Interactive Chess Puzzle Board Styles */
+.chess-board {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  width: 100%;
+  max-width: 360px;
+  aspect-ratio: 1 / 1;
+  margin: 1rem auto;
+  border: 3px solid #1b263b;
+  border-radius: 4px;
+  overflow: hidden;
+  user-select: none;
+}
+
+.square {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  cursor: pointer;
+  position: relative;
+  transition: background-color 0.15s ease;
+}
+
+.square.light {
+  background-color: #f0d9b5;
+}
+
+.square.dark {
+  background-color: #b58863;
+}
+
+.square.selected {
+  background-color: #f6f669 !important;
+  box-shadow: inset 0 0 0 3px #1b263b;
+}
+
+.square.correct-move {
+  background-color: #86efac !important;
+}
+
+.square.wrong-move {
+  background-color: #fca5a5 !important;
+}
+
+.coord-rank {
+  position: absolute;
+  top: 2px;
+  left: 3px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 0.55);
+}
+
+.coord-file {
+  position: absolute;
+  bottom: 1px;
+  right: 3px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 0.55);
+}
+
+.puzzle-controls {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 480px) {
+  .square {
+    font-size: 1.55rem;
+  }
+}
+
+/* Media Query for Mobile Devices (Rubric Requirement) */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.65rem;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  .card {
+    padding: 1.15rem;
+  }
+
+  table,
+  thead,
+  tbody,
+  th,
+  td,
+  tr {
+    font-size: 0.9rem;
+  }
+}

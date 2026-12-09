@@ -1,0 +1,111 @@
+<!--
+  Author: Michael Mimnaugh
+  Filename: index.html
+  Description: Home page for the Chess Learning Hub website
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Master the 64 Squares | Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Master the 64 Squares</h1>
+    <p>A Practical Guide to Chess Openings, Endgames, and Tactical Puzzles</p>
+  </header>
+
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="openings.html">Openings</a>
+    <a href="endgames.html">Endgames</a>
+    <a href="puzzles.html">Puzzles</a>
+    <a href="contact.html">Contact &amp; Resources</a>
+  </nav>
+
+  <main>
+    <section class="card">
+      <h2>Welcome to Your Chess Journey</h2>
+      <p>
+        Chess is a game of strategy, pattern recognition, and patience. Whether you are just learning how the pieces move or looking to sharpen your tournament preparation, breaking the game down into three phases—the opening, the middlegame, and the endgame—makes improvement achievable for any player.
+      </p>
+      <p>
+        After five years of studying and playing chess, I built this site to share the core principles, opening setups, and endgame checkmate techniques that helped me grow the most as a player.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Website Introduction &amp; Gameplay</h2>
+      <p>
+        Watch this short introduction where I explain what you will learn across this website—from piece movement and algebraic notation to classic openings, endgames, and tactical puzzles—while playing a live game of chess.
+      </p>
+      <div class="video-wrapper">
+        <video controls preload="metadata">
+          <source src="chess-walkthrough.mp4" type="video/mp4">
+          <source src="chess-walkthrough.webm" type="video/webm">
+          Your browser does not support the HTML5 video tag.
+        </video>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>How the Pieces Move</h2>
+      <p>
+        Each chess piece moves in a distinct pattern across the 64 squares. Below are animated examples demonstrating every piece, including the Pawn's three movement and capture rules:
+      </p>
+      <div class="image-gallery">
+        <figure>
+          <img src="pawn-one.gif" alt="Animated demonstration of a Pawn moving forward one square">
+          <figcaption><strong>Pawn (Standard Move):</strong> Pawns move straight forward one square at a time when the square ahead is empty.</figcaption>
+        </figure>
+        <figure>
+          <img src="pawn-two.gif" alt="Animated demonstration of a Pawn advancing two squares on its first move">
+          <figcaption><strong>Pawn (Starting Double-Step):</strong> On a Pawn's very first move of the game, it has the option to advance two squares forward.</figcaption>
+        </figure>
+        <figure>
+          <img src="pawn-capture.gif" alt="Animated demonstration of a Pawn capturing diagonally">
+          <figcaption><strong>Pawn (Diagonal Capture):</strong> Unlike its forward movement, a Pawn captures enemy pieces one square diagonally forward.</figcaption>
+        </figure>
+        <figure>
+          <img src="knight-move.gif" alt="Animated demonstration of a Knight moving in an L-shape">
+          <figcaption><strong>The Knight:</strong> Moves in an L-shape (two squares in one direction and one square perpendicular) and is the only piece that can jump over others.</figcaption>
+        </figure>
+        <figure>
+          <img src="bishop-move.gif" alt="Animated demonstration of a Bishop moving diagonally">
+          <figcaption><strong>The Bishop:</strong> Slides diagonally across any number of open squares, staying on its starting square color the entire game.</figcaption>
+        </figure>
+        <figure>
+          <img src="rook-move.gif" alt="Animated demonstration of a Rook moving horizontally and vertically">
+          <figcaption><strong>The Rook:</strong> Moves horizontally along ranks or vertically along files across any number of unobstructed squares.</figcaption>
+        </figure>
+        <figure>
+          <img src="queen-move.gif" alt="Animated demonstration of a Queen moving in any straight or diagonal line">
+          <figcaption><strong>The Queen:</strong> The most powerful piece on the board, combining the moves of both the Rook and the Bishop.</figcaption>
+        </figure>
+        <figure>
+          <img src="king-move.gif" alt="Animated demonstration of a King moving one square in any direction">
+          <figcaption><strong>The King:</strong> Moves one square in any direction—horizontally, vertically, or diagonally—and must be protected from checkmate.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Understanding Algebraic Chess Notation</h2>
+      <p>
+        Before exploring the openings on the next page, it helps to know how chess moves are written down. Every square on the board has a unique coordinate made up of a vertical file letter (<strong>a</strong> through <strong>h</strong> from left to right) and a horizontal rank number (<strong>1</strong> through <strong>8</strong> from bottom to top).
+      </p>
+      <p>
+        Capital letters identify which piece is moving: <strong>K</strong> = King, <strong>Q</strong> = Queen, <strong>R</strong> = Rook, <strong>B</strong> = Bishop, and <strong>N</strong> = Knight. Pawns have no capital letter—only the destination square is written (for example, <strong>e4</strong> means a pawn moves to e4, while <strong>Nf3</strong> means a Knight moves to f3). An <strong>x</strong> indicates a capture, and <strong>O-O</strong> represents kingside castling.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Michael Mimnaugh | Website Page Development Final Project</p>
+  </footer>
+
+</body>
+</html>
